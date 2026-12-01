@@ -12,3 +12,9 @@ scikit-learn
 matplotlib
 wordcloud
 openpyxl
+streamlit
+plotly
+sentence-transformers
+scipy
+joblib
+Pillow
